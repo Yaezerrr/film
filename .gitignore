@@ -1,0 +1,9 @@
+# Node.js dependencies
+node_modules/
+# Vite build output
+dist/
+# Environment variables
+.env
+# Editor and OS files
+.DS_Store
+*.log
